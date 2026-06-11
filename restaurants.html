@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Für dich</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #faf8f4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #b8a98a;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: 32px;
+      font-weight: 400;
+      color: #1a1a18;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+
+    .sub {
+      font-size: 15px;
+      font-weight: 300;
+      color: #7a7060;
+      line-height: 1.65;
+      margin-bottom: 2.5rem;
+      max-width: 320px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: #d9cfbe;
+      margin: 0 auto 2.5rem;
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: #fff;
+      border: 1px solid #ece8df;
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      text-align: left;
+    }
+
+    .card:hover {
+      border-color: #c9be9e;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .card:active {
+      transform: scale(0.99);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      background: #f5f1e8;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .card-text {
+      flex: 1;
+    }
+
+    .card-name {
+      font-size: 17px;
+      font-weight: 500;
+      color: #1a1a18;
+      margin-bottom: 2px;
+    }
+
+    .card-location {
+      font-size: 13px;
+      color: #9a9080;
+      font-weight: 300;
+    }
+
+    .card-arrow {
+      font-size: 18px;
+      color: #c9be9e;
+    }
+
+    .footer {
+      margin-top: 2.5rem;
+      font-size: 12px;
+      color: #c4baaa;
+      font-weight: 300;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="eyebrow">Alles Gute zur Taufe</p>
+    <h1>Wir laden euch ein</h1>
+    <p class="sub">Zu diesem besonderen Anlass schenken wir euch einen schönen Abend — such dir einfach aus, worauf ihr mehr Lust habt.</p>
+    <div class="divider"></div>
+    <div class="cards">
+      <a class="card" href="https://www.sushi-b.de/" target="_blank" rel="noopener">
+        <div class="card-icon">🍣</div>
+        <div class="card-text">
+          <div class="card-name">Sushi B.</div>
+          <div class="card-location">Deidesheim · Weingut Reichsrat von Buhl</div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+      <a class="card" href="https://959heidelberg.com/" target="_blank" rel="noopener">
+        <div class="card-icon">🍽️</div>
+        <div class="card-text">
+          <div class="card-name">959</div>
+          <div class="card-location">Heidelberg · inkl. Pino's Bar</div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+    </div>
+    <p class="footer">Alles Liebe, Jule & Joel ♡</p>
+  </div>
+</body>
+</html>
